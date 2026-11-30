@@ -1,2 +1,3 @@
 # aiton-previews
-Mockup previews of websites prepared for local businesses.
+
+Draft website mockups. These pages are not live customer sites and should not be indexed.
